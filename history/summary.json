@@ -496,10 +496,10 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "up",
+    "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.84%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "92.83%",
     "uptimeMonth": "83.76%",
     "uptimeYear": "98.56%",
     "time": 169,
@@ -521,7 +521,8 @@
       "2026-11-22": 389,
       "2026-11-24": 575,
       "2026-12-05": 243,
-      "2026-12-04": 479
+      "2026-12-04": 479,
+      "2026-12-06": 1
     }
   },
   {
