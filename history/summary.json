@@ -12,7 +12,7 @@
     "uptimeYear": "98.46%",
     "time": 119,
     "timeDay": 144,
-    "timeWeek": 144,
+    "timeWeek": 143,
     "timeMonth": 134,
     "timeYear": 119,
     "dailyMinutesDown": {
@@ -37,7 +37,7 @@
     "uptimeYear": "98.46%",
     "time": 2648,
     "timeDay": 1715,
-    "timeWeek": 1805,
+    "timeWeek": 1846,
     "timeMonth": 1688,
     "timeYear": 2271,
     "dailyMinutesDown": {
@@ -62,7 +62,7 @@
     "uptimeYear": "98.46%",
     "time": 1737,
     "timeDay": 1484,
-    "timeWeek": 1333,
+    "timeWeek": 1285,
     "timeMonth": 1350,
     "timeYear": 1435,
     "dailyMinutesDown": {
@@ -88,7 +88,7 @@
     "uptimeYear": "97.76%",
     "time": 2666,
     "timeDay": 2419,
-    "timeWeek": 2917,
+    "timeWeek": 2859,
     "timeMonth": 2569,
     "timeYear": 2610,
     "dailyMinutesDown": {
@@ -160,7 +160,7 @@
     "uptimeYear": "97.96%",
     "time": 1456,
     "timeDay": 1792,
-    "timeWeek": 2229,
+    "timeWeek": 2305,
     "timeMonth": 2066,
     "timeYear": 1514,
     "dailyMinutesDown": {
@@ -232,7 +232,7 @@
     "uptimeYear": "99.63%",
     "time": 1276,
     "timeDay": 1202,
-    "timeWeek": 1361,
+    "timeWeek": 1330,
     "timeMonth": 1307,
     "timeYear": 1270,
     "dailyMinutesDown": {
@@ -258,7 +258,7 @@
     "uptimeYear": "100.00%",
     "time": 254,
     "timeDay": 432,
-    "timeWeek": 329,
+    "timeWeek": 310,
     "timeMonth": 339,
     "timeYear": 275,
     "dailyMinutesDown": {}
@@ -276,7 +276,7 @@
     "uptimeYear": "97.61%",
     "time": 2245,
     "timeDay": 2142,
-    "timeWeek": 2462,
+    "timeWeek": 2526,
     "timeMonth": 2004,
     "timeYear": 2030,
     "dailyMinutesDown": {
@@ -348,7 +348,7 @@
     "uptimeYear": "97.39%",
     "time": 3315,
     "timeDay": 2716,
-    "timeWeek": 2861,
+    "timeWeek": 2848,
     "timeMonth": 2787,
     "timeYear": 3315,
     "dailyMinutesDown": {
@@ -422,7 +422,7 @@
     "uptimeYear": "96.41%",
     "time": 4604,
     "timeDay": 2736,
-    "timeWeek": 3164,
+    "timeWeek": 3211,
     "timeMonth": 2865,
     "timeYear": 5282,
     "dailyMinutesDown": {
@@ -496,15 +496,15 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "down",
-    "uptime": "99.67%",
-    "uptimeDay": "92.19%",
-    "uptimeWeek": "86.87%",
-    "uptimeMonth": "82.39%",
-    "uptimeYear": "98.45%",
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "49.30%",
+    "uptimeWeek": "80.74%",
+    "uptimeMonth": "80.98%",
+    "uptimeYear": "98.33%",
     "time": 169,
-    "timeDay": 195,
-    "timeWeek": 187,
+    "timeDay": 181,
+    "timeWeek": 183,
     "timeMonth": 180,
     "timeYear": 171,
     "dailyMinutesDown": {
@@ -523,7 +523,7 @@
       "2026-12-05": 243,
       "2026-12-04": 479,
       "2026-12-06": 489,
-      "2026-12-08": 112
+      "2026-12-08": 730
     }
   },
   {
@@ -539,7 +539,7 @@
     "uptimeYear": "99.60%",
     "time": 169,
     "timeDay": 193,
-    "timeWeek": 192,
+    "timeWeek": 190,
     "timeMonth": 182,
     "timeYear": 169,
     "dailyMinutesDown": {
@@ -560,7 +560,7 @@
     "uptimeYear": "99.98%",
     "time": 552,
     "timeDay": 575,
-    "timeWeek": 539,
+    "timeWeek": 543,
     "timeMonth": 539,
     "timeYear": 557,
     "dailyMinutesDown": {
