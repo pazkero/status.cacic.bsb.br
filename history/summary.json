@@ -39,7 +39,7 @@
     "timeDay": 1970,
     "timeWeek": 1464,
     "timeMonth": 1639,
-    "timeYear": 2246,
+    "timeYear": 2245,
     "dailyMinutesDown": {
       "2026-07-27": 1440,
       "2026-07-26": 1440,
@@ -64,7 +64,7 @@
     "timeDay": 1286,
     "timeWeek": 1181,
     "timeMonth": 1313,
-    "timeYear": 1433,
+    "timeYear": 1434,
     "dailyMinutesDown": {
       "2026-07-28": 0,
       "2026-07-27": 1440,
@@ -80,17 +80,17 @@
     "url": "https://sig.unb.br/sigaa/",
     "icon": "https://icons.duckduckgo.com/ip3/sig.unb.br.ico",
     "slug": "sigaa",
-    "status": "down",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "86.09%",
-    "uptimeWeek": "89.41%",
-    "uptimeMonth": "96.40%",
-    "uptimeYear": "97.69%",
-    "time": 2676,
-    "timeDay": 2619,
-    "timeWeek": 3135,
-    "timeMonth": 2852,
-    "timeYear": 2625,
+    "uptimeDay": "78.80%",
+    "uptimeWeek": "87.95%",
+    "uptimeMonth": "96.06%",
+    "uptimeYear": "97.66%",
+    "time": 2677,
+    "timeDay": 2842,
+    "timeWeek": 3149,
+    "timeMonth": 2865,
+    "timeYear": 2627,
     "dailyMinutesDown": {
       "2026-07-09": 98,
       "2026-07-10": 832,
@@ -146,7 +146,7 @@
       "2026-12-17": 115,
       "2026-12-16": 329,
       "2026-12-18": 497,
-      "2026-12-19": 128
+      "2026-12-19": 276
     }
   },
   {
@@ -154,17 +154,17 @@
     "url": "https://sei.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/sei.unb.br.ico",
     "slug": "sei",
-    "status": "down",
+    "status": "up",
     "uptime": "99.56%",
-    "uptimeDay": "86.76%",
-    "uptimeWeek": "89.65%",
-    "uptimeMonth": "97.62%",
-    "uptimeYear": "97.93%",
-    "time": 1504,
-    "timeDay": 2388,
-    "timeWeek": 1884,
-    "timeMonth": 2098,
-    "timeYear": 1540,
+    "uptimeDay": "79.13%",
+    "uptimeWeek": "88.18%",
+    "uptimeMonth": "97.28%",
+    "uptimeYear": "97.90%",
+    "time": 1505,
+    "timeDay": 2310,
+    "timeWeek": 1909,
+    "timeMonth": 2100,
+    "timeYear": 1541,
     "dailyMinutesDown": {
       "2026-07-07": 162,
       "2026-07-08": 431,
@@ -220,7 +220,7 @@
       "2026-12-17": 110,
       "2026-12-16": 324,
       "2026-12-18": 487,
-      "2026-12-19": 123
+      "2026-12-19": 271
     }
   },
   {
@@ -238,7 +238,7 @@
     "timeDay": 1198,
     "timeWeek": 1256,
     "timeMonth": 1301,
-    "timeYear": 1273,
+    "timeYear": 1274,
     "dailyMinutesDown": {
       "2026-05-01": 714,
       "2026-05-02": 714,
@@ -271,16 +271,16 @@
     "url": "https://ouvidoria.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/ouvidoria.unb.br.ico",
     "slug": "ouvidoria",
-    "status": "down",
-    "uptime": "99.50%",
-    "uptimeDay": "87.42%",
-    "uptimeWeek": "93.37%",
-    "uptimeMonth": "98.47%",
-    "uptimeYear": "97.63%",
-    "time": 2234,
-    "timeDay": 2482,
-    "timeWeek": 1864,
-    "timeMonth": 2037,
+    "status": "up",
+    "uptime": "99.49%",
+    "uptimeDay": "79.47%",
+    "uptimeWeek": "91.91%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "97.60%",
+    "time": 2212,
+    "timeDay": 2374,
+    "timeWeek": 1894,
+    "timeMonth": 2041,
     "timeYear": 2027,
     "dailyMinutesDown": {
       "2026-07-03": 521,
@@ -337,7 +337,7 @@
       "2026-09-27": 215,
       "2026-12-18": 477,
       "2026-12-17": 73,
-      "2026-12-19": 118
+      "2026-12-19": 266
     }
   },
   {
@@ -345,16 +345,16 @@
     "url": "https://ru.unb.br/index.php/cardapio",
     "icon": "https://icons.duckduckgo.com/ip3/ru.unb.br.ico",
     "slug": "restaurante",
-    "status": "down",
-    "uptime": "99.49%",
-    "uptimeDay": "88.09%",
-    "uptimeWeek": "93.56%",
-    "uptimeMonth": "98.52%",
-    "uptimeYear": "97.58%",
+    "status": "up",
+    "uptime": "99.48%",
+    "uptimeDay": "79.80%",
+    "uptimeWeek": "92.10%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "97.55%",
     "time": 3292,
-    "timeDay": 2670,
-    "timeWeek": 2673,
-    "timeMonth": 2773,
+    "timeDay": 2900,
+    "timeWeek": 2742,
+    "timeMonth": 2790,
     "timeYear": 3292,
     "dailyMinutesDown": {
       "2026-07-01": 79,
@@ -412,7 +412,7 @@
       "2026-09-27": 210,
       "2026-12-18": 467,
       "2026-12-17": 68,
-      "2026-12-19": 114
+      "2026-12-19": 261
     }
   },
   {
@@ -420,17 +420,17 @@
     "url": "http://cca.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/cca.unb.br.ico",
     "slug": "departamento",
-    "status": "down",
+    "status": "up",
     "uptime": "99.25%",
-    "uptimeDay": "88.76%",
-    "uptimeWeek": "93.75%",
-    "uptimeMonth": "98.56%",
-    "uptimeYear": "96.47%",
-    "time": 4645,
-    "timeDay": 3162,
-    "timeWeek": 2719,
-    "timeMonth": 2882,
-    "timeYear": 5234,
+    "uptimeDay": "80.13%",
+    "uptimeWeek": "92.29%",
+    "uptimeMonth": "98.23%",
+    "uptimeYear": "96.44%",
+    "time": 4647,
+    "timeDay": 3136,
+    "timeWeek": 2756,
+    "timeMonth": 2888,
+    "timeYear": 5238,
     "dailyMinutesDown": {
       "2026-07-04": 346,
       "2026-07-05": 827,
@@ -495,7 +495,7 @@
       "2026-11-18": 497,
       "2026-12-18": 457,
       "2026-12-17": 63,
-      "2026-12-19": 109
+      "2026-12-19": 256
     }
   },
   {
@@ -503,15 +503,15 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "down",
+    "status": "up",
     "uptime": "99.61%",
-    "uptimeDay": "89.33%",
-    "uptimeWeek": "93.41%",
-    "uptimeMonth": "91.42%",
-    "uptimeYear": "98.17%",
+    "uptimeDay": "80.42%",
+    "uptimeWeek": "91.94%",
+    "uptimeMonth": "91.08%",
+    "uptimeYear": "98.14%",
     "time": 170,
-    "timeDay": 155,
-    "timeWeek": 160,
+    "timeDay": 167,
+    "timeWeek": 163,
     "timeMonth": 176,
     "timeYear": 171,
     "dailyMinutesDown": {
@@ -535,7 +535,7 @@
       "2026-12-17": 91,
       "2026-12-16": 315,
       "2026-12-18": 153,
-      "2026-12-19": 105
+      "2026-12-19": 252
     }
   },
   {
@@ -553,7 +553,7 @@
     "timeDay": 167,
     "timeWeek": 161,
     "timeMonth": 179,
-    "timeYear": 169,
+    "timeYear": 170,
     "dailyMinutesDown": {
       "2026-10-12": 1074,
       "2026-10-11": 1008
