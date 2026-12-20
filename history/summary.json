@@ -80,16 +80,16 @@
     "url": "https://sig.unb.br/sigaa/",
     "icon": "https://icons.duckduckgo.com/ip3/sig.unb.br.ico",
     "slug": "sigaa",
-    "status": "down",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "86.71%",
-    "uptimeWeek": "87.75%",
-    "uptimeMonth": "96.02%",
-    "uptimeYear": "97.68%",
+    "uptimeDay": "85.78%",
+    "uptimeWeek": "87.62%",
+    "uptimeMonth": "95.99%",
+    "uptimeYear": "97.67%",
     "time": 2676,
-    "timeDay": 3289,
-    "timeWeek": 3149,
-    "timeMonth": 2865,
+    "timeDay": 2833,
+    "timeWeek": 3085,
+    "timeMonth": 2851,
     "timeYear": 2627,
     "dailyMinutesDown": {
       "2026-07-10": 832,
@@ -146,7 +146,7 @@
       "2026-12-16": 329,
       "2026-12-18": 497,
       "2026-12-19": 276,
-      "2026-12-20": 20
+      "2026-12-20": 33
     }
   },
   {
@@ -154,17 +154,17 @@
     "url": "https://sei.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/sei.unb.br.ico",
     "slug": "sei",
-    "status": "down",
+    "status": "up",
     "uptime": "99.56%",
-    "uptimeDay": "87.38%",
-    "uptimeWeek": "88.04%",
-    "uptimeMonth": "97.25%",
-    "uptimeYear": "97.92%",
-    "time": 1505,
-    "timeDay": 2156,
-    "timeWeek": 1909,
-    "timeMonth": 2100,
-    "timeYear": 1541,
+    "uptimeDay": "86.45%",
+    "uptimeWeek": "87.90%",
+    "uptimeMonth": "97.22%",
+    "uptimeYear": "97.91%",
+    "time": 1506,
+    "timeDay": 1941,
+    "timeWeek": 1894,
+    "timeMonth": 2089,
+    "timeYear": 1542,
     "dailyMinutesDown": {
       "2026-07-07": 57,
       "2026-07-08": 431,
@@ -221,7 +221,7 @@
       "2026-12-16": 324,
       "2026-12-18": 487,
       "2026-12-19": 271,
-      "2026-12-20": 15
+      "2026-12-20": 28
     }
   },
   {
@@ -272,16 +272,16 @@
     "url": "https://ouvidoria.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/ouvidoria.unb.br.ico",
     "slug": "ouvidoria",
-    "status": "down",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "88.04%",
-    "uptimeWeek": "91.81%",
-    "uptimeMonth": "98.11%",
+    "uptimeDay": "87.11%",
+    "uptimeWeek": "91.67%",
+    "uptimeMonth": "98.08%",
     "uptimeYear": "97.67%",
     "time": 2211,
-    "timeDay": 2158,
-    "timeWeek": 1894,
-    "timeMonth": 2041,
+    "timeDay": 1932,
+    "timeWeek": 1876,
+    "timeMonth": 2031,
     "timeYear": 2027,
     "dailyMinutesDown": {
       "2026-07-03": 147,
@@ -339,7 +339,7 @@
       "2026-12-18": 477,
       "2026-12-17": 73,
       "2026-12-19": 266,
-      "2026-12-20": 10
+      "2026-12-20": 24
     }
   },
   {
@@ -347,17 +347,17 @@
     "url": "https://ru.unb.br/index.php/cardapio",
     "icon": "https://icons.duckduckgo.com/ip3/ru.unb.br.ico",
     "slug": "restaurante",
-    "status": "down",
-    "uptime": "99.49%",
-    "uptimeDay": "88.71%",
-    "uptimeWeek": "92.04%",
-    "uptimeMonth": "98.17%",
-    "uptimeYear": "97.57%",
-    "time": 2965,
-    "timeDay": 3359,
-    "timeWeek": 2742,
-    "timeMonth": 2790,
-    "timeYear": 3292,
+    "status": "up",
+    "uptime": "99.48%",
+    "uptimeDay": "87.78%",
+    "uptimeWeek": "91.91%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "97.56%",
+    "time": 2973,
+    "timeDay": 3990,
+    "timeWeek": 2913,
+    "timeMonth": 2844,
+    "timeYear": 3296,
     "dailyMinutesDown": {
       "2026-07-02": 523,
       "2026-07-03": 724,
@@ -414,7 +414,7 @@
       "2026-12-18": 467,
       "2026-12-17": 68,
       "2026-12-19": 261,
-      "2026-12-20": 5
+      "2026-12-20": 19
     }
   },
   {
@@ -422,17 +422,17 @@
     "url": "http://cca.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/cca.unb.br.ico",
     "slug": "departamento",
-    "status": "down",
+    "status": "up",
     "uptime": "99.26%",
-    "uptimeDay": "89.37%",
-    "uptimeWeek": "92.28%",
-    "uptimeMonth": "98.22%",
+    "uptimeDay": "88.44%",
+    "uptimeWeek": "92.15%",
+    "uptimeMonth": "98.19%",
     "uptimeYear": "96.50%",
-    "time": 4652,
-    "timeDay": 3085,
-    "timeWeek": 2756,
-    "timeMonth": 2888,
-    "timeYear": 5238,
+    "time": 4655,
+    "timeDay": 3535,
+    "timeWeek": 2868,
+    "timeMonth": 2920,
+    "timeYear": 5235,
     "dailyMinutesDown": {
       "2026-07-04": 49,
       "2026-07-05": 827,
@@ -498,7 +498,7 @@
       "2026-12-18": 457,
       "2026-12-17": 63,
       "2026-12-19": 256,
-      "2026-12-20": 1
+      "2026-12-20": 14
     }
   },
   {
