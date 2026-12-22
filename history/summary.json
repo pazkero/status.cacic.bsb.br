@@ -83,9 +83,9 @@
     "status": "down",
     "uptime": "99.50%",
     "uptimeDay": "43.84%",
-    "uptimeWeek": "78.28%",
-    "uptimeMonth": "95.00%",
-    "uptimeYear": "97.64%",
+    "uptimeWeek": "77.88%",
+    "uptimeMonth": "94.91%",
+    "uptimeYear": "97.63%",
     "time": 2676,
     "timeDay": 1984,
     "timeWeek": 3107,
@@ -148,7 +148,7 @@
       "2026-12-19": 276,
       "2026-12-20": 33,
       "2026-12-21": 921,
-      "2026-12-22": 20
+      "2026-12-22": 61
     }
   },
   {
@@ -159,9 +159,9 @@
     "status": "down",
     "uptime": "99.53%",
     "uptimeDay": "44.17%",
-    "uptimeWeek": "78.67%",
-    "uptimeMonth": "95.09%",
-    "uptimeYear": "97.79%",
+    "uptimeWeek": "78.26%",
+    "uptimeMonth": "95.00%",
+    "uptimeYear": "97.78%",
     "time": 1506,
     "timeDay": 1307,
     "timeWeek": 1883,
@@ -224,7 +224,7 @@
       "2026-12-19": 271,
       "2026-12-20": 28,
       "2026-12-21": 916,
-      "2026-12-22": 15
+      "2026-12-22": 56
     }
   },
   {
@@ -278,9 +278,9 @@
     "status": "down",
     "uptime": "99.49%",
     "uptimeDay": "44.51%",
-    "uptimeWeek": "82.53%",
-    "uptimeMonth": "95.98%",
-    "uptimeYear": "97.58%",
+    "uptimeWeek": "82.13%",
+    "uptimeMonth": "95.89%",
+    "uptimeYear": "97.57%",
     "time": 2213,
     "timeDay": 1560,
     "timeWeek": 1858,
@@ -343,7 +343,7 @@
       "2026-12-19": 266,
       "2026-12-20": 24,
       "2026-12-21": 911,
-      "2026-12-22": 10
+      "2026-12-22": 51
     }
   },
   {
@@ -354,8 +354,8 @@
     "status": "down",
     "uptime": "99.46%",
     "uptimeDay": "44.84%",
-    "uptimeWeek": "82.86%",
-    "uptimeMonth": "96.06%",
+    "uptimeWeek": "82.46%",
+    "uptimeMonth": "95.96%",
     "uptimeYear": "97.44%",
     "time": 2983,
     "timeDay": 2281,
@@ -420,7 +420,7 @@
       "2026-12-19": 261,
       "2026-12-20": 19,
       "2026-12-21": 906,
-      "2026-12-22": 6
+      "2026-12-22": 46
     }
   },
   {
@@ -429,11 +429,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cca.unb.br.ico",
     "slug": "departamento",
     "status": "down",
-    "uptime": "99.23%",
+    "uptime": "99.22%",
     "uptimeDay": "45.17%",
-    "uptimeWeek": "83.34%",
-    "uptimeMonth": "96.17%",
-    "uptimeYear": "96.34%",
+    "uptimeWeek": "82.93%",
+    "uptimeMonth": "96.07%",
+    "uptimeYear": "96.33%",
     "time": 4669,
     "timeDay": 4351,
     "timeWeek": 3078,
@@ -504,7 +504,7 @@
       "2026-12-17": 63,
       "2026-12-19": 256,
       "2026-12-21": 902,
-      "2026-12-22": 1
+      "2026-12-22": 42
     }
   },
   {
@@ -512,13 +512,13 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "up",
+    "status": "down",
     "uptime": "99.59%",
-    "uptimeDay": "61.98%",
+    "uptimeDay": "61.94%",
     "uptimeWeek": "86.51%",
-    "uptimeMonth": "90.39%",
+    "uptimeMonth": "90.48%",
     "uptimeYear": "98.04%",
-    "time": 170,
+    "time": 169,
     "timeDay": 159,
     "timeWeek": 158,
     "timeMonth": 173,
@@ -545,7 +545,8 @@
       "2026-12-16": 315,
       "2026-12-18": 153,
       "2026-12-19": 252,
-      "2026-12-21": 548
+      "2026-12-21": 548,
+      "2026-12-22": 1
     }
   },
   {
