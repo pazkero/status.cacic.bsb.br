@@ -80,11 +80,11 @@
     "url": "https://sig.unb.br/sigaa/",
     "icon": "https://icons.duckduckgo.com/ip3/sig.unb.br.ico",
     "slug": "sigaa",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "49.21%",
-    "uptimeWeek": "72.52%",
-    "uptimeMonth": "91.29%",
+    "uptimeDay": "47.55%",
+    "uptimeWeek": "72.28%",
+    "uptimeMonth": "91.24%",
     "uptimeYear": "97.38%",
     "time": 2650,
     "timeDay": 2555,
@@ -92,8 +92,7 @@
     "timeMonth": 2853,
     "timeYear": 2625,
     "dailyMinutesDown": {
-      "2026-07-12": 236,
-      "2026-07-11": 2,
+      "2026-07-12": 167,
       "2026-07-13": 447,
       "2026-07-15": 249,
       "2026-07-16": 90,
@@ -149,7 +148,8 @@
       "2026-12-21": 921,
       "2026-12-22": 486,
       "2026-12-24": 428,
-      "2026-12-25": 731
+      "2026-12-25": 731,
+      "2026-12-26": 24
     }
   },
   {
@@ -157,19 +157,18 @@
     "url": "https://sei.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/sei.unb.br.ico",
     "slug": "sei",
-    "status": "up",
+    "status": "down",
     "uptime": "99.48%",
-    "uptimeDay": "49.55%",
-    "uptimeWeek": "72.80%",
-    "uptimeMonth": "91.40%",
-    "uptimeYear": "97.54%",
+    "uptimeDay": "48.22%",
+    "uptimeWeek": "72.61%",
+    "uptimeMonth": "91.36%",
+    "uptimeYear": "97.55%",
     "time": 1510,
     "timeDay": 1579,
     "timeWeek": 1710,
     "timeMonth": 2016,
-    "timeYear": 1552,
+    "timeYear": 1553,
     "dailyMinutesDown": {
-      "2026-07-09": 93,
       "2026-07-10": 818,
       "2026-07-11": 164,
       "2026-07-12": 221,
@@ -226,7 +225,8 @@
       "2026-12-21": 916,
       "2026-12-22": 481,
       "2026-12-24": 423,
-      "2026-12-25": 727
+      "2026-12-25": 727,
+      "2026-12-26": 19
     }
   },
   {
@@ -277,19 +277,19 @@
     "url": "https://ouvidoria.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/ouvidoria.unb.br.ico",
     "slug": "ouvidoria",
-    "status": "up",
-    "uptime": "99.45%",
-    "uptimeDay": "49.88%",
-    "uptimeWeek": "73.09%",
-    "uptimeMonth": "92.32%",
-    "uptimeYear": "97.39%",
-    "time": 2206,
+    "status": "down",
+    "uptime": "99.46%",
+    "uptimeDay": "48.88%",
+    "uptimeWeek": "72.95%",
+    "uptimeMonth": "92.28%",
+    "uptimeYear": "97.42%",
+    "time": 2197,
     "timeDay": 1910,
     "timeWeek": 1790,
     "timeMonth": 2018,
     "timeYear": 2021,
     "dailyMinutesDown": {
-      "2026-07-05": 309,
+      "2026-07-05": 114,
       "2026-07-06": 565,
       "2026-07-07": 324,
       "2026-07-08": 421,
@@ -346,7 +346,8 @@
       "2026-12-21": 911,
       "2026-12-22": 476,
       "2026-12-24": 418,
-      "2026-12-25": 722
+      "2026-12-25": 722,
+      "2026-12-26": 14
     }
   },
   {
@@ -354,19 +355,19 @@
     "url": "https://ru.unb.br/index.php/cardapio",
     "icon": "https://icons.duckduckgo.com/ip3/ru.unb.br.ico",
     "slug": "restaurante",
-    "status": "up",
-    "uptime": "99.42%",
-    "uptimeDay": "50.21%",
-    "uptimeWeek": "73.38%",
-    "uptimeMonth": "92.41%",
-    "uptimeYear": "97.23%",
-    "time": 3018,
+    "status": "down",
+    "uptime": "99.43%",
+    "uptimeDay": "49.55%",
+    "uptimeWeek": "73.28%",
+    "uptimeMonth": "92.39%",
+    "uptimeYear": "97.29%",
+    "time": 3023,
     "timeDay": 2924,
     "timeWeek": 2953,
     "timeMonth": 2820,
     "timeYear": 3283,
     "dailyMinutesDown": {
-      "2026-07-03": 511,
+      "2026-07-03": 142,
       "2026-07-04": 355,
       "2026-07-05": 842,
       "2026-07-06": 556,
@@ -424,7 +425,8 @@
       "2026-12-21": 906,
       "2026-12-22": 471,
       "2026-12-24": 413,
-      "2026-12-25": 717
+      "2026-12-25": 717,
+      "2026-12-26": 10
     }
   },
   {
@@ -432,19 +434,18 @@
     "url": "http://cca.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/cca.unb.br.ico",
     "slug": "departamento",
-    "status": "up",
-    "uptime": "99.19%",
-    "uptimeDay": "50.55%",
-    "uptimeWeek": "73.80%",
-    "uptimeMonth": "92.54%",
-    "uptimeYear": "96.17%",
-    "time": 4692,
+    "status": "down",
+    "uptime": "99.20%",
+    "uptimeDay": "50.21%",
+    "uptimeWeek": "73.75%",
+    "uptimeMonth": "92.53%",
+    "uptimeYear": "96.19%",
+    "time": 4697,
     "timeDay": 2966,
     "timeWeek": 3042,
     "timeMonth": 2919,
     "timeYear": 5244,
     "dailyMinutesDown": {
-      "2026-07-05": 104,
       "2026-07-06": 546,
       "2026-07-07": 297,
       "2026-07-08": 403,
@@ -510,7 +511,8 @@
       "2026-12-21": 902,
       "2026-12-22": 467,
       "2026-12-24": 408,
-      "2026-12-25": 712
+      "2026-12-25": 712,
+      "2026-12-26": 5
     }
   },
   {
@@ -518,13 +520,13 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "up",
+    "status": "down",
     "uptime": "99.51%",
-    "uptimeDay": "52.71%",
-    "uptimeWeek": "75.25%",
+    "uptimeDay": "52.66%",
+    "uptimeWeek": "75.24%",
     "uptimeMonth": "87.92%",
     "uptimeYear": "97.70%",
-    "time": 169,
+    "time": 170,
     "timeDay": 166,
     "timeWeek": 164,
     "timeMonth": 169,
@@ -555,7 +557,7 @@
       "2026-12-22": 714,
       "2026-12-24": 404,
       "2026-12-25": 571,
-      "2026-12-26": 110
+      "2026-12-26": 111
     }
   },
   {
