@@ -157,17 +157,17 @@
     "url": "https://sei.unb.br/",
     "icon": "https://icons.duckduckgo.com/ip3/sei.unb.br.ico",
     "slug": "sei",
-    "status": "down",
-    "uptime": "99.48%",
-    "uptimeDay": "78.25%",
-    "uptimeWeek": "80.76%",
-    "uptimeMonth": "89.60%",
-    "uptimeYear": "97.54%",
-    "time": 1518,
-    "timeDay": 2647,
-    "timeWeek": 1967,
-    "timeMonth": 2015,
-    "timeYear": 1563,
+    "status": "up",
+    "uptime": "99.47%",
+    "uptimeDay": "69.66%",
+    "uptimeWeek": "77.95%",
+    "uptimeMonth": "88.95%",
+    "uptimeYear": "97.49%",
+    "time": 1520,
+    "timeDay": 2540,
+    "timeWeek": 1997,
+    "timeMonth": 2023,
+    "timeYear": 1565,
     "dailyMinutesDown": {
       "2026-07-11": 164,
       "2026-07-10": 75,
@@ -228,7 +228,7 @@
       "2026-12-25": 727,
       "2026-12-26": 402,
       "2026-12-29": 235,
-      "2026-12-30": 154
+      "2026-12-30": 437
     }
   },
   {
