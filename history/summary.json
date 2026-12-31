@@ -159,7 +159,7 @@
     "slug": "sei",
     "status": "up",
     "uptime": "99.47%",
-    "uptimeDay": "70.68%",
+    "uptimeDay": "72.18%",
     "uptimeWeek": "77.95%",
     "uptimeMonth": "88.95%",
     "uptimeYear": "97.49%",
@@ -522,14 +522,14 @@
     "url": "mx.yandex.net",
     "icon": "https://favicons.githubusercontent.com/mail.yandex.com",
     "slug": "yandex-inbound-mail",
-    "status": "down",
+    "status": "up",
     "uptime": "99.48%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "81.29%",
-    "uptimeMonth": "86.10%",
+    "uptimeDay": "98.49%",
+    "uptimeWeek": "81.08%",
+    "uptimeMonth": "86.05%",
     "uptimeYear": "97.54%",
     "time": 170,
-    "timeDay": 0,
+    "timeDay": 147,
     "timeWeek": 149,
     "timeMonth": 166,
     "timeYear": 169,
@@ -561,7 +561,7 @@
       "2026-12-25": 571,
       "2026-12-26": 493,
       "2026-12-27": 417,
-      "2026-12-31": 1
+      "2026-12-31": 22
     }
   },
   {
